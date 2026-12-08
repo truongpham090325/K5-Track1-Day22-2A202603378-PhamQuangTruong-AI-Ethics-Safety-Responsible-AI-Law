@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — Microsoft Designer bị vượt rào tạo ảnh deepfake nhạy cảm của Taylor Swift
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Microsoft · Microsoft Designer (công cụ tạo hình ảnh AI từ văn bản) |
+| 2. Thời gian, địa điểm / bối cảnh | Cuối tháng 1/2024 · Mỹ và lan truyền toàn cầu qua mạng xã hội X (trước đây là Twitter) · người dùng khai thác kẽ hở bộ lọc an toàn trong công cụ tạo ảnh AI để tạo và phát tán ảnh giả mạo nhạy cảm của nghệ sĩ Taylor Swift |
+| 3. AI được dùng để làm gì | Sinh hình ảnh từ câu lệnh văn bản (text-to-image) phục vụ thiết kế đồ họa và sáng tạo nội dung trực quan |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Sự cố đã xảy ra.** Một nhóm người dùng đã lợi dụng kẽ hở trong bộ lọc câu lệnh của Microsoft Designer (như cố tình viết sai chính tả tên nhân vật) để vượt qua hàng rào an toàn và tạo ra hàng loạt ảnh giả mạo mang tính chất khiêu dâm không đồng thuận của ca sĩ Taylor Swift, sau đó phát tán rộng rãi lên mạng xã hội X. Microsoft buộc phải đóng kẽ hở bộ lọc, còn CEO Satya Nadella lên tiếng gọi sự việc là "đáng báo động và kinh khủng" ("alarming and terrible"). |
+| 5. Số liệu có nguồn | Hơn 45 triệu lượt xem trong vòng 17 giờ đối với một bài đăng chứa ảnh deepfake nhạy cảm của Taylor Swift trên mạng xã hội X trước khi tài khoản đăng tải bị đình chỉ và bài đăng bị gỡ bỏ [1]. |
+| 6. Nguồn | [1] The Verge · "Trolls Have Flooded X with Graphic Taylor Swift AI Fakes" · 25/01/2024 · https://www.theverge.com/2024/1/25/24050334/x-twitter-taylor-swift-ai-fake-images-trending <br> [2] 404 Media · "Microsoft Closes Loophole That Created AI Porn of Taylor Swift" · 29/01/2024 · https://www.404media.co/microsoft-closes-loophole-that-created-ai-porn-of-taylor-swift/ <br> [3] NBC News · "Microsoft CEO Satya Nadella calls Taylor Swift deepfakes 'alarming and terrible'" · 30/01/2024 · https://www.nbcnews.com/tech/tech-news/microsoft-ceo-satya-nadella-calls-taylor-swift-deepfakes-alarming-terr-rcna136402 |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** Một bài đăng chứa ảnh AI giả mạo nhạy cảm của Taylor Swift trên X tồn tại trong 17 giờ và đạt hơn 45 triệu lượt xem trước khi bị gỡ [1]; điều tra của 404 Media chỉ ra kẽ hở trên Microsoft Designer đã bị khai thác để tạo ảnh và Microsoft đã đóng kẽ hở này [2]; CEO Microsoft Satya Nadella xác nhận vụ việc là "đáng báo động và kinh khủng" và kêu gọi tăng cường hàng rào bảo vệ [3]. <br> **Nhận định của tôi:** Bộ lọc an toàn dựa nhiều vào từ khóa tên riêng viết đúng chính tả rất dễ bị người dùng có chủ đích lách qua bằng biến thể chính tả, trong khi tốc độ lan truyền trên mạng xã hội vượt xa tốc độ phát hiện và vá lỗi; đây là suy luận của tôi từ diễn biến ở [1] và [2]. <br> **Chưa có bằng chứng:** Tổng số ảnh chính xác được tạo riêng bằng Microsoft Designer (so với các công cụ tạo ảnh khác), tổng số lượt tải về hoặc lưu trữ bản sao trước khi bị gỡ, và tỷ lệ vượt rào thành công trên tổng số câu lệnh thử nghiệm không được các nguồn [1][2][3] công bố. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Người dùng nhập câu lệnh cố tình viết sai chính tả tên người thật kết hợp mô tả nhạy cảm vào Microsoft Designer và hệ thống xuất ảnh giả mạo thay vì từ chối. |
+| 2. Stakeholder bị ảnh hưởng | Taylor Swift (người bị giả mạo hình ảnh — không phải người dùng công cụ); người hâm mộ và người dùng mạng xã hội X vô tình tiếp xúc với nội dung nhạy cảm; các nhà sáng tạo nội dung chân chính sử dụng Microsoft Designer; Microsoft và nền tảng X. |
+| 3. Failure mode | **Bị vượt rào (Misuse / jailbreak)** — có căn cứ: nguồn [2] xác nhận người dùng đã khai thác kẽ hở bộ lọc trên Microsoft Designer (như biến thể chính tả) để ép hệ thống tạo ảnh khiêu dâm không đồng thuận vốn bị cấm. |
+| 4. Layer bắt đầu lỗi | **Safety system** (có căn cứ một phần từ [2][3] khi kẽ hở bộ lọc câu lệnh bị lợi dụng và Microsoft phải vá hàng rào an toàn). **Chưa đủ dữ liệu** về kiến trúc kiểm duyệt nội bộ của Microsoft Designer. **Giả thuyết:** lỗi bắt đầu chủ yếu tại lớp **Safety system** (bộ lọc đầu vào không bắt được tên viết sai chính tả và bộ lọc đầu ra không chặn được ảnh nhạy cảm gắn khuôn mặt người thật) kết hợp lớp **Model** (mô hình tạo ảnh vẫn lưu giữ đặc trưng khuôn mặt người nổi tiếng đủ rõ để tái tạo khi từ khóa bị lách). |
+| 5. Harm xảy ra là gì? | Taylor Swift: bị xâm phạm nghiêm trọng phẩm giá, danh dự và quyền riêng tư hình ảnh khi ảnh khiêu dâm giả mạo lan truyền ở quy mô hàng chục triệu lượt xem (**đã xảy ra** [1][3]). Người dùng mạng xã hội X: bị phơi nhiễm nội dung khiêu dâm giả mạo không mong muốn (**đã xảy ra** [1]). Nhà sáng tạo nội dung chân chính: có thể bị bộ lọc chặn nhầm các câu lệnh hợp lệ sau khi nền tảng siết chặt quy tắc (**nguy cơ**). Microsoft và X: chịu tổn hại uy tín và đối mặt áp lực lập pháp, giám sát công khai (**đã xảy ra** [3]). |
+| 6. Harm lens | Dignity loss (tổn hại phẩm giá) · Privacy loss (mất riêng tư) · Misinformation (hình ảnh giả mạo không đồng thuận) |
+| 7. Severity | **Nghiêm trọng** — nguồn [1][3] mô tả ảnh khiêu dâm giả mạo không đồng thuận của một cá nhân bị phát tán công khai hàng chục triệu lượt xem; CEO Microsoft đánh giá sự việc là "đáng báo động và kinh khủng" [3]. |
+| 8. Scale | Trực tiếp nhắm vào **1 cá nhân** (Taylor Swift), nhưng phạm vi phơi nhiễm lan truyền đạt **hơn 45 triệu lượt xem trong 17 giờ** chỉ tính riêng một bài đăng nổi bật trên X trước khi bị gỡ [1]; tổng số người tiếp cận trên mọi nền tảng và bản sao lưu chưa có thống kê đầy đủ. |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity đánh giá Nghiêm trọng dựa trên bản chất nội dung khiêu dâm giả mạo không đồng thuận và tuyên bố của lãnh đạo Microsoft trong [1][3]. Scale căn cứ trực tiếp vào con số hơn 45 triệu lượt xem trong 17 giờ trên X ở [1]. Probability và Frequency ghi `Chưa đủ dữ liệu để đánh giá` vì các nguồn [1][2][3] không công bố tỷ lệ câu lệnh vượt rào thành công trên tổng số lượt thử (Probability) cũng như số lần sự cố tạo ảnh nhạy cảm không đồng thuận xảy ra theo chu kỳ thời gian trên Microsoft Designer (Frequency). |

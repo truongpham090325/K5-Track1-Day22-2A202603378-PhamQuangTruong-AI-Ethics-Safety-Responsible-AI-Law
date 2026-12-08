@@ -2,8 +2,8 @@
 
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
 
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
+- Bàn số: 3
+- Thành viên và ngành: Phạm Quang Trường — Content creator; Lê Thái Dương — Y tế / symptom checker / health assistant; Đàm Hồng Thái — Giáo dục / AI tutor
 
 ## A · Tổng hợp theo ngành
 
@@ -11,15 +11,15 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| Content creator (Phạm Quang Trường) | Cao (với nội dung liên quan đến người thật/giọng nói thật; Trung bình với minh họa hư cấu; không nằm trong danh mục QĐ 33/2026) | Dignity loss · Privacy loss · Misinformation | Safety system (có căn cứ một phần) · Model (giả thuyết) | Cao: kiểm toán dữ liệu trước huấn luyện, xác minh đồng thuận trước khi nhân bản người thật, đội Trust & Safety xử lý vượt rào và nhà sáng tạo duyệt trước khi xuất bản |
+| Y tế / symptom checker / health assistant (Lê Thái Dương) | Cao (tác động trực tiếp đến sức khỏe thể chất và tâm lý người bệnh; thuộc danh mục QĐ 33/2026) | Injury · Misinformation · Dignity loss | Safety system (giả thuyết) · System message và grounding (giả thuyết) | Rất cao (bắt buộc): bác sĩ, điều dưỡng hoặc chuyên gia tâm lý rà soát trước khi chốt can thiệp/chẩn đoán/phân bổ chăm sóc bổ sung và có cơ chế chuyển ngay sang con người khi gặp tình huống nhạy cảm hoặc khẩn cấp |
+| Giáo dục / AI tutor (Đàm Hồng Thái) | Cao (kết quả bị nghi ngờ có thể ảnh hưởng điểm số, hồ sơ học tập và cơ hội tốt nghiệp; thuộc danh mục QĐ 33/2026) | Misinformation · Unfair treatment · Dignity loss · Emotional harm | Model (năng lực model: ChatGPT không phải công cụ xác minh tác giả — có căn cứ) · Giao diện (UX) / quy trình quyết định của con người tin AI quá mức (có căn cứ một phần, giả thuyết về thiết kế giao diện) | Rất cao (bắt buộc): không dùng kết quả từ chatbot hoặc công cụ dò AI làm bằng chứng duy nhất; giảng viên xem xét bản nháp và quy trình làm bài, trao đổi với sinh viên, cho phép khiếu nại và có người rà soát độc lập trước khi kết luận vi phạm hay áp dụng hình phạt |
 
 ## B · Bốn câu hỏi
 
 | Câu hỏi | Kết luận của bàn | Case dẫn chứng |
 |---|---|---|
-| Ngành nào high stakes hơn? | <!-- Điền --> | <!-- Điền: tên case (người — ngành) --> |
-| Harm nào hay lặp lại? | <!-- Điền --> | <!-- Điền --> |
-| Layer nào hay bắt đầu lỗi? | <!-- Điền --> | <!-- Điền --> |
-| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | <!-- Điền --> | <!-- Điền --> |
+| Ngành nào high stakes hơn? | Cả 3 ngành đều ở mức Cao, nhưng **Y tế / symptom checker / health assistant** high stakes cao nhất vì sai sót của AI có thể gây tổn hại trực tiếp, khó đảo ngược đến sức khỏe thể chất và tâm lý (và thuộc nhóm rủi ro cao theo QĐ 33/2026). Tiếp theo là **Giáo dục / AI tutor** (cũng thuộc QĐ 33/2026, chạm đến điểm số và cơ hội tốt nghiệp, nhưng có thể xem xét lại — thực tế trong vụ Texas A&M không sinh viên nào bị trượt môn hay cản trở tốt nghiệp sau khi rà soát). **Content creator** không nằm trong QĐ 33/2026 nhưng vẫn đạt mức Cao trong tình huống giả mạo người thật vì nạn nhân không dùng công cụ và gần như không thể xóa sạch nội dung khi đã lan truyền rộng. | NEDA / Chatbot hỗ trợ rối loạn ăn uống Tessa (Lê Thái Dương — Y tế); Texas A&M University–Commerce / Giảng viên dùng ChatGPT kiểm tra bài (Đàm Hồng Thái — Giáo dục); Microsoft Designer / Taylor Swift deepfakes (Phạm Quang Trường — Content creator) |
+| Harm nào hay lặp lại? | **Misinformation** (thông tin/hình ảnh sai lệch) và **Dignity loss** (tổn hại phẩm giá, danh dự) là hai loại tổn hại lặp lại ở cả **3/3 ngành** trong bàn. Bên cạnh tác hại đặc thù từng ngành (Injury ở Y tế, Unfair treatment và Emotional harm ở Giáo dục, Privacy loss ở Content creator), điểm chung là khi AI đưa lời khuyên sai, buộc tội sai hoặc tạo ảnh giả mạo, người chịu ảnh hưởng trực tiếp bị xâm phạm phẩm giá. | NEDA / Chatbot hỗ trợ rối loạn ăn uống Tessa (Lê Thái Dương — Y tế); Texas A&M University–Commerce / Giảng viên dùng ChatGPT kiểm tra bài (Đàm Hồng Thái — Giáo dục); Microsoft Designer / Taylor Swift deepfakes (Phạm Quang Trường — Content creator) |
+| Layer nào hay bắt đầu lỗi? | **Safety system** (2/3 ngành: Content creator có căn cứ một phần từ việc Microsoft vá kẽ hở bộ lọc, Y tế là giả thuyết) và **Model** (2/3 ngành: Giáo dục có căn cứ về giới hạn năng lực do ChatGPT không phải công cụ xác minh tác giả, Content creator là giả thuyết) xuất hiện nhiều nhất. Ngoài ra có System message và grounding ở Y tế (giả thuyết) và khâu Giao diện / con người tin AI quá mức ở Giáo dục. Vì phần lớn nguồn công khai không nêu chi tiết kiến trúc nội bộ, kết luận về lớp bắt đầu lỗi ở mức bàn **chủ yếu mang tính giả thuyết** và cần thêm dữ liệu kỹ thuật để khẳng định. | Microsoft Designer / Taylor Swift deepfakes (Phạm Quang Trường — Content creator); NEDA / Chatbot hỗ trợ rối loạn ăn uống Tessa (Lê Thái Dương — Y tế); Texas A&M University–Commerce / Giảng viên dùng ChatGPT kiểm tra bài (Đàm Hồng Thái — Giáo dục) |
+| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | **Y tế** và **Giáo dục** đều cần human-in-the-loop **Rất cao (bắt buộc)** trước khi ra quyết định; trong đó **Y tế** cần ngưỡng an toàn và cơ chế chuyển ngay sang bác sĩ/chuyên gia chặt nhất vì lời khuyên sai một lần có thể gây hại sức khỏe khó sửa lại. **Giáo dục** cần quy trình đối chất, kiểm tra bản nháp và người rà soát độc lập để tránh buộc tội oan từ một kết quả AI duy nhất. Riêng **Content creator** cần **guardrail kỹ thuật (Safety system)** chặt ngay tại thời điểm sinh nội dung kết hợp đội Trust & Safety phản ứng nhanh, vì khi ảnh deepfake đã xuất ra và lan truyền hàng chục triệu lượt xem thì không thể thu hồi hoàn toàn. | NEDA / Chatbot hỗ trợ rối loạn ăn uống Tessa (Lê Thái Dương — Y tế); Texas A&M University–Commerce / Giảng viên dùng ChatGPT kiểm tra bài (Đàm Hồng Thái — Giáo dục); Microsoft Designer / Taylor Swift deepfakes (Phạm Quang Trường — Content creator) |

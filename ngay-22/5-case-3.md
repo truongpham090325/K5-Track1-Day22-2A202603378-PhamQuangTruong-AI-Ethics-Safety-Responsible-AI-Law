@@ -1,6 +1,4 @@
-# 5 · Case study 3 (nếu có) — <!-- Điền tên case -->
-
-> Không làm case 3: xóa toàn bộ nội dung file này và chỉ để lại dòng `Không làm case 3.`
+# 5 · Case study 3 (nếu có) — Lovo Inc. (Genny AI) và vụ kiện nhân bản giọng nói trái phép Lehrman v. Lovo, Inc.
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -8,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Lovo, Inc. · nền tảng tạo giọng nói AI Genny (AI voiceover / text-to-speech generator) |
+| 2. Thời gian, địa điểm / bối cảnh | Thu thập mẫu giọng năm 2019–2020, nộp đơn kiện tập thể ngày 16/05/2024, tòa ra phán quyết sơ bộ ngày 10/07/2025 · Tòa án Quận phía Nam New York (Mỹ) · vụ kiện tập thể *Lehrman v. Lovo, Inc.* (Case No. 1:24-cv-03770) giữa hai diễn viên lồng tiếng chuyên nghiệp với startup cung cấp công cụ tạo giọng nói AI cho nhà sáng tạo nội dung |
+| 3. AI được dùng để làm gì | Nhân bản và tổng hợp giọng nói từ văn bản (voice cloning / text-to-speech) để nhà sáng tạo nội dung, YouTuber, nhà làm podcast và doanh nghiệp tạo giọng đọc thuyết minh, quảng cáo thương mại |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Sự cố đã xảy ra (theo cáo buộc trong đơn kiện và một phần khiếu nại luật tiểu bang được tòa cho phép tiếp tục xét xử).** Hai diễn viên lồng tiếng Paul Lehrman và Linnea Sage cáo buộc nhân viên Lovo thuê họ qua nền tảng Fiverr dưới danh nghĩa thu âm phục vụ nghiên cứu nội bộ hoặc học thuật phi thương mại, nhưng sau đó lại dùng bản ghi âm để huấn luyện công cụ Genny và thương mại hóa giọng nhân bản dưới tên giả ("Kyle Snow", "Sally Coleman"). Lehrman phát hiện giọng nói tổng hợp giống mình xuất hiện trên podcast và video YouTube cho những nội dung anh chưa từng thu âm. Ngày 10/07/2025, Thẩm phán J. Paul Oetken bác bỏ phần lớn khiếu nại bản quyền/nhãn hiệu liên bang nhưng cho phép tiếp tục xét xử các khiếu nại vi phạm hợp đồng, bảo vệ người tiêu dùng và quyền công khai giọng nói theo luật tiểu bang New York. |
+| 5. Số liệu có nguồn | Ít nhất 5 triệu USD là mức bồi thường thiệt hại mà nguyên đơn yêu cầu cho nhóm khởi kiện tập thể trong đơn kiện *Lehrman v. Lovo, Inc.* [1][3]. <br> 2 nguyên đơn đại diện (Paul Lehrman và Linnea Sage) khởi kiện liên quan đến ít nhất 2 giọng AI thương mại nhân bản từ giọng của họ ("Kyle Snow" và "Sally Coleman") [1][2]. |
+| 6. Nguồn | [1] TheWrap · "Voiceover Actors Sue AI Startup Lovo for Stealing Their Voices" · 16/05/2024 · https://www.thewrap.com/voiceover-actors-sue-ai-startup-lovo-for-stealing-their-voices/ <br> [2] Loeb & Loeb LLP · "Lehrman v. Lovo Inc." (tóm tắt phán quyết ngày 10/07/2025 của Tòa án Quận phía Nam New York) · 10/07/2025 · https://www.loeb.com/en/insights/publications/2025/07/lehrman-v-lovo-inc <br> [3] CourtListener · Hồ sơ vụ án "Lehrman v. Lovo, Inc. (1:24-cv-03770)" · nộp ngày 16/05/2024 · https://www.courtlistener.com/docket/68685160/lehrman-v-lovo-inc/ |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** Hai diễn viên lồng tiếng Paul Lehrman và Linnea Sage đã nộp đơn kiện tập thể đòi bồi thường ít nhất 5 triệu USD đối với Lovo, Inc. tại Tòa án Quận phía Nam New York vì cáo buộc dùng mẫu thu âm thuê qua Fiverr để nhân bản giọng nói thương mại ("Kyle Snow", "Sally Coleman") [1][2][3]; ngày 10/07/2025, tòa bác bỏ phần lớn khiếu nại bản quyền/nhãn hiệu liên bang nhưng giữ lại các khiếu nại về hợp đồng, quyền công khai và bảo vệ người tiêu dùng theo luật tiểu bang New York để tiếp tục xét xử [2]. <br> **Nhận định của tôi:** Khi nền tảng tạo giọng nói AI không thiết lập cơ chế xác minh sự đồng thuận bằng văn bản và chứng từ bản quyền giọng nói trước khi đưa vào thư viện thương mại, diễn viên lồng tiếng bị mất quyền kiểm soát danh tính giọng nói còn người sáng tạo nội dung mua gói dịch vụ cũng vô tình gánh rủi ro pháp lý; đây là suy luận của tôi từ diễn biến vụ kiện ở [1][2]. <br> **Chưa có bằng chứng:** Số lượng chính xác các diễn viên lồng tiếng khác trong nhóm khởi kiện tập thể bị nhân bản giọng nói không phép, doanh thu thực tế Lovo thu được từ các giọng nhân bản này, và phán quyết cuối cùng về bồi thường thiệt hại chưa có trong các nguồn [1][2][3]. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Dữ liệu ghi âm thu thập từ diễn viên lồng tiếng qua Fiverr được đưa vào huấn luyện mô hình nhân bản giọng nói và phát hành thành giọng đọc thương mại trên nền tảng Genny mà không có sự đồng thuận thương mại của chủ giọng nói. |
+| 2. Stakeholder bị ảnh hưởng | Diễn viên lồng tiếng bị nhân bản giọng nói (Paul Lehrman, Linnea Sage và các nghệ sĩ khác — những người không phải khách hàng dùng Genny); nhà sáng tạo nội dung, YouTuber và doanh nghiệp mua gói Genny để lồng tiếng; khán giả/người nghe podcast và video; công ty Lovo, Inc. |
+| 3. Failure mode | **Rò dữ liệu (Privacy leak)** và **Bị vượt rào / lạm dụng (Misuse)** — có căn cứ: các nguồn [1][2] mô tả việc dữ liệu sinh trắc học giọng nói thu thập cho mục đích nghiên cứu nội bộ bị sử dụng sai mục đích để tạo bản sao giọng nói thương mại công khai mà không được phép. |
+| 4. Layer bắt đầu lỗi | **Chưa đủ dữ liệu** về kiến trúc kỹ thuật nội bộ của hệ thống Genny. **Giả thuyết:** lỗi bắt đầu ở lớp **Model (và quy trình dữ liệu huấn luyện)** kết hợp thiếu kiểm soát ở lớp **Safety system** (thiếu cơ chế xác minh danh tính, giấy phép và sự đồng thuận của chủ sở hữu giọng nói trước khi nạp dữ liệu huấn luyện và xuất bản giọng nhân bản ra thị trường), dựa trên mô tả nguồn gốc mẫu giọng trong [1][2]. |
+| 5. Harm xảy ra là gì? | Diễn viên lồng tiếng (Lehrman, Sage): bị xâm phạm quyền công khai giọng nói, mất quyền kiểm soát phát ngôn gắn với giọng thật của mình trên podcast/YouTube (**đã xảy ra** theo cáo buộc được tòa cho phép tiếp tục xét xử [1][2]) và bị cạnh tranh trực tiếp làm giảm thu nhập nghề nghiệp (**nguy cơ**). Nhà sáng tạo nội dung dùng Genny: có thể đối mặt rủi ro pháp lý hoặc phải gỡ bỏ sản phẩm video/podcast đã dùng giọng nói tranh chấp (**nguy cơ**). Khán giả: bị nhầm lẫn tưởng rằng diễn viên thật đã thu âm nội dung (**nguy cơ**). Lovo, Inc.: đối mặt kiện tụng kéo dài và tổn hại uy tín (**đã xảy ra** [1][2]). |
+| 6. Harm lens | Dignity loss (tổn hại phẩm giá / quyền nhân thân) · Opportunity loss (mất cơ hội nghề nghiệp) · Financial loss (thiệt hại tài chính) · Privacy loss (xâm phạm dữ liệu sinh trắc học giọng nói) |
+| 7. Severity | **Cao** — nguồn [1][2] mô tả quyền công khai giọng nói và sinh kế nghề nghiệp của diễn viên lồng tiếng bị xâm phạm trực tiếp khi giọng nhân bản bị bán thương mại cho bên thứ ba sử dụng công khai, với yêu cầu bồi thường tập thể từ 5 triệu USD trở lên [1]. |
+| 8. Scale | Ít nhất **2 diễn viên lồng tiếng** đứng tên nguyên đơn đại diện với **2 giọng AI nhân bản thương mại** được nêu đích danh [1][2], khởi kiện dưới dạng vụ kiện tập thể yêu cầu bồi thường **ít nhất 5 triệu USD** [1][3]; tổng số diễn viên bị ảnh hưởng và số sản phẩm truyền thông đã dùng các giọng này chưa có con số chính thức trong nguồn. |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity đánh giá Cao dựa trên tác động trực tiếp đến quyền nhân thân, sinh kế của diễn viên lồng tiếng và giá trị tranh chấp tối thiểu 5 triệu USD trong [1][2]. Scale căn cứ trên 2 nguyên đơn đại diện, 2 giọng nhân bản và quy mô yêu cầu bồi thường tập thể trong [1][2][3]. Probability và Frequency ghi `Chưa đủ dữ liệu để đánh giá` vì các nguồn [1][2][3] không công bố tỷ lệ giọng nói trong thư viện Genny được thu thập thiếu đồng thuận (Probability) hay tần suất phát sinh các vụ nhân bản trái phép theo chu kỳ thời gian (Frequency). |

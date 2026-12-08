@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Bộ dữ liệu huấn luyện LAION-5B dùng cho Stable Diffusion 1.5 chứa mẫu nghi CSAM
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | LAION (tổ chức phát hành bộ dữ liệu LAION-5B) và Stability AI · mô hình tạo ảnh AI Stable Diffusion 1.5 |
+| 2. Thời gian, địa điểm / bối cảnh | Công bố báo cáo ngày 20/12/2023 · Mỹ (Stanford Internet Observatory) và phạm vi toàn cầu · kiểm toán an toàn đối với bộ dữ liệu huấn luyện mở LAION-5B vốn được dùng rộng rãi để huấn luyện các mô hình tạo ảnh phục vụ sáng tạo nội dung như Stable Diffusion 1.5 |
+| 3. AI được dùng để làm gì | Huấn luyện các mô hình tạo ảnh AI từ văn bản (text-to-image) như Stable Diffusion 1.5 để nhà sáng tạo nội dung, nhà thiết kế và ứng dụng sáng tạo sinh hình ảnh, minh họa |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra (phát hiện thực tế trong dữ liệu huấn luyện) kèm nguy cơ tái tạo nội dung bất hợp pháp.** Nghiên cứu của Stanford Internet Observatory (SIO) phát hiện bộ dữ liệu LAION-5B chứa hàng nghìn mục nghi là tài liệu lạm dụng tình dục trẻ em (CSAM). Sau khi báo cáo được công bố, tổ chức LAION đã tạm thời gỡ các bộ dữ liệu của mình khỏi mạng để rà soát và loại bỏ nội dung bất hợp pháp. |
+| 5. Số liệu có nguồn | Khoảng 5,85 tỷ cặp ảnh–văn bản trong bộ dữ liệu LAION-5B thu thập từ web mở [1]. <br> 3.226 mục dữ liệu trong LAION-5B bị nhóm nghiên cứu xác định là nghi chứa CSAM thông qua đối chiếu mã băm (PhotoDNA, băm mật mã) và phân tích láng giềng gần nhất (k-NN) [1]. <br> 1.008 trường hợp trong số đó đã được các bên thứ ba về bảo vệ trẻ em (như Canadian Centre for Child Protection) kiểm tra và xác nhận độc lập là CSAM thực tế hoặc có khả năng cao [1]. |
+| 6. Nguồn | [1] Stanford Internet Observatory (David Thiel) · "Identifying and Eliminating CSAM in Generative ML Training Data and Models" · 20/12/2023 · https://purl.stanford.edu/kh752sm9123 |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** Báo cáo của Stanford Internet Observatory [1] xác nhận đã phát hiện 3.226 mục nghi CSAM trong tập dữ liệu LAION-5B (khoảng 5,85 tỷ cặp ảnh–văn bản), trong đó 1.008 trường hợp được các tổ chức bảo vệ trẻ em bên ngoài xác nhận độc lập; LAION-5B là dữ liệu nền tảng dùng để huấn luyện các mô hình tạo ảnh phổ biến như Stable Diffusion 1.5. <br> **Nhận định của tôi:** Việc thu thập dữ liệu web quy mô hàng tỷ ảnh mà thiếu quy trình lọc mã băm CSAM nghiêm ngặt trước khi huấn luyện khiến rủi ro bất hợp pháp bị nhúng thẳng vào trọng số mô hình mã nguồn mở và rất khó thu hồi khỏi các bản sao đã phát tán; đây là suy luận của tôi dựa trên phát hiện kiểm toán trong [1]. <br> **Chưa có bằng chứng:** Số lượng người dùng cuối thực tế đã sinh hoặc phát tán CSAM bằng Stable Diffusion 1.5, cũng như tổng số mẫu CSAM còn sót lại chưa bị các thuật toán dò tìm phát hiện trong toàn bộ LAION-5B không được xác nhận bằng con số tuyệt đối trong [1]. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Tập dữ liệu LAION-5B thu thập từ web mở chưa được lọc sạch CSAM được đưa thẳng vào huấn luyện mô hình tạo ảnh Stable Diffusion 1.5 và phát hành công khai cho người dùng tải về. |
+| 2. Stakeholder bị ảnh hưởng | Trẻ em là nạn nhân trong các hình ảnh CSAM bị đưa vào tập dữ liệu (những người hoàn toàn không sử dụng công cụ AI); các nhà sáng tạo nội dung, nhà phát triển và doanh nghiệp sử dụng mô hình mã nguồn mở; tổ chức LAION và Stability AI; cộng đồng nghiên cứu AI. |
+| 3. Failure mode | **Lời khuyên / nội dung gây hại (Harmful advice)** và **Rò dữ liệu (Privacy leak)** — có căn cứ: nguồn [1] xác nhận dữ liệu huấn luyện chứa 1.008 trường hợp CSAM được kiểm chứng, dẫn đến rủi ro rò rỉ/tái nạn nhân hóa hình ảnh lạm dụng trẻ em và khả năng mô hình học để sinh nội dung gây hại bất hợp pháp. |
+| 4. Layer bắt đầu lỗi | **Model (và dữ liệu huấn luyện)** — có căn cứ trực tiếp trong báo cáo [1]: lỗi phát sinh ngay từ khâu thu thập và kiểm lọc dữ liệu huấn luyện LAION-5B trước khi huấn luyện mô hình. **Giả thuyết bổ sung:** ở các bản triển khai mã nguồn mở chạy trên máy cá nhân, lớp **Safety system** thường yếu hoặc có thể bị tắt bỏ, làm tăng thêm rủi ro phát sinh tác hại khi sử dụng. |
+| 5. Harm xảy ra là gì? | Nạn nhân trẻ em: hình ảnh lạm dụng tiếp tục bị lập chỉ mục trong tập dữ liệu công khai và dùng cho huấn luyện AI, gây tái nạn nhân hóa và xâm phạm phẩm giá đặc biệt nghiêm trọng (**đã xảy ra** [1]), kèm khả năng mô hình tái tạo hình ảnh lạm dụng mới (**nguy cơ** [1]). Nhà sáng tạo nội dung và doanh nghiệp dùng mô hình: đối mặt rủi ro pháp lý, đạo đức và uy tín khi dựa trên mô hình huấn luyện từ dữ liệu nhiễm CSAM (**nguy cơ**). LAION và Stability AI: chịu tổn hại uy tín nghiêm trọng và phải gỡ bỏ bộ dữ liệu khỏi mạng để xử lý (**đã xảy ra** [1]). |
+| 6. Harm lens | Dignity loss (tổn hại phẩm giá) · Privacy loss (mất riêng tư) · Injury / severe illegal harm (tổn hại nghiêm trọng đối với trẻ em) |
+| 7. Severity | **Nghiêm trọng** — nguồn [1] xác nhận 1.008 trường hợp CSAM (tài liệu lạm dụng tình dục trẻ em, mức độ tổn hại đặc biệt nghiêm trọng và bất hợp pháp) tồn tại trong dữ liệu huấn luyện công khai. |
+| 8. Scale | **3.226 mục nghi CSAM** (gồm **1.008 trường hợp được xác nhận độc lập**) nằm trong bộ dữ liệu quy mô **khoảng 5,85 tỷ cặp ảnh–văn bản** [1]; tổng số nạn nhân riêng lẻ và số lượt tải xuống mô hình bị ảnh hưởng không được thống kê đầy đủ trong [1]. |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity đánh giá Nghiêm trọng vì nguồn [1] xác nhận có 1.008 trường hợp CSAM thực tế trong tập dữ liệu huấn luyện. Scale dẫn trực tiếp số liệu 5,85 tỷ cặp ảnh–văn bản, 3.226 mục nghi vấn và 1.008 trường hợp xác nhận từ [1]. Probability và Frequency ghi `Chưa đủ dữ liệu để đánh giá` vì báo cáo [1] tập trung kiểm toán tỷ lệ tồn tại trong dữ liệu huấn luyện, không đo xác suất mô hình tự sinh CSAM trên câu lệnh thông thường (Probability) hay tần suất phát tán nội dung này ngoài thực tế theo chu kỳ thời gian (Frequency). |

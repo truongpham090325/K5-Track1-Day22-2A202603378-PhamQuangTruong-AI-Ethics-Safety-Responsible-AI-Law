@@ -18,6 +18,7 @@ Bạn chọn một ngành, chấm nhanh rủi ro của ngành đó, rồi phân 
 **Dành cho ai:** không cần API key hay biết code. Bạn cần trình duyệt để tìm và đọc nguồn, và slide ngày 22. Python 3.9+ (không cài thêm thư viện) chỉ để chạy script tự kiểm. [Xem các chặng và điểm tự kiểm](CHECKPOINTS.md).
 
 **Sau buổi học bạn làm được:**
+
 - chấm risk profile của một ngành theo bốn câu hỏi: tác hại chính, mức high stakes, dữ liệu nhạy cảm, nhu cầu human review;
 - tóm tắt một case AI có thật đủ 7 mục, mỗi số liệu gắn với một nguồn, tách bằng chứng khỏi nhận định;
 - dùng 8 kiểu lỗi và 4 lớp của system map để điền Harm Map 11 trường, biết khi nào phải ghi "Chưa đủ dữ liệu để đánh giá";
@@ -56,15 +57,15 @@ flowchart LR
     K --> N["Ở nhà<br/>case 2–3, nộp"]
 ```
 
-| Giờ | Phần | Bạn làm ra |
-|---|---|---|
-| 0:00–0:03 | Giới thiệu phần thực hành | |
-| 0:03–0:15 | [Bước 1–2 · Chọn ngành, Industry Risk Snapshot](docs/03-industry-snapshot.md) | README (mục 1), [`ngay-22/2-industry-snapshot.md`](ngay-22/2-industry-snapshot.md) |
-| 0:15–0:37 | [Bước 3a · Tìm case thật, viết Brief Case](docs/04-brief-case.md) | Phần Brief Case trong [`ngay-22/3-case-1.md`](ngay-22/3-case-1.md) |
-| 0:37–0:55 | [Bước 3b · Harm Map Worksheet, tự kiểm](docs/05-harm-map.md) | Phần Harm Map trong [`ngay-22/3-case-1.md`](ngay-22/3-case-1.md) |
-| 0:55–1:35 | [Bài tập 2 · Theo bàn: tìm pattern chung](docs/06-table-pattern.md) | [`ngay-22/6-bang-tong-hop-ban.md`](ngay-22/6-bang-tong-hop-ban.md) |
-| 1:35–1:45 | Tổng kết của giảng viên | |
-| Ở nhà | [Case 2–3, AI log, nộp](docs/07-submission.md) | [`4-case-2.md`](ngay-22/4-case-2.md), [`5-case-3.md`](ngay-22/5-case-3.md), [`AI_SUPPORT_LOG.md`](ngay-22/AI_SUPPORT_LOG.md) |
+| Giờ       | Phần                                                                          | Bạn làm ra                                                                                                                   |
+| --------- | ----------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| 0:00–0:03 | Giới thiệu phần thực hành                                                     |                                                                                                                              |
+| 0:03–0:15 | [Bước 1–2 · Chọn ngành, Industry Risk Snapshot](docs/03-industry-snapshot.md) | README (mục 1), [`ngay-22/2-industry-snapshot.md`](ngay-22/2-industry-snapshot.md)                                           |
+| 0:15–0:37 | [Bước 3a · Tìm case thật, viết Brief Case](docs/04-brief-case.md)             | Phần Brief Case trong [`ngay-22/3-case-1.md`](ngay-22/3-case-1.md)                                                           |
+| 0:37–0:55 | [Bước 3b · Harm Map Worksheet, tự kiểm](docs/05-harm-map.md)                  | Phần Harm Map trong [`ngay-22/3-case-1.md`](ngay-22/3-case-1.md)                                                             |
+| 0:55–1:35 | [Bài tập 2 · Theo bàn: tìm pattern chung](docs/06-table-pattern.md)           | [`ngay-22/6-bang-tong-hop-ban.md`](ngay-22/6-bang-tong-hop-ban.md)                                                           |
+| 1:35–1:45 | Tổng kết của giảng viên                                                       |                                                                                                                              |
+| Ở nhà     | [Case 2–3, AI log, nộp](docs/07-submission.md)                                | [`4-case-2.md`](ngay-22/4-case-2.md), [`5-case-3.md`](ngay-22/5-case-3.md), [`AI_SUPPORT_LOG.md`](ngay-22/AI_SUPPORT_LOG.md) |
 
 Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang 7) là 02:15–04:00.
 
@@ -78,25 +79,25 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## Cấu trúc repo
 
-| Thư mục, file | Dùng để |
-|---|---|
-| [`README.md`](README.md) | **Mục 1** của bài nộp: thông tin đầu bài, và mục lục tới mục 2–6 |
-| [`ngay-22/`](ngay-22/) | Bài làm của bạn: **mục 2–6** theo đúng khung bài nộp, cộng AI log |
-| [`docs/`](docs/) | Hướng dẫn từng bước |
-| [`scripts/`](scripts/) | Script tự kiểm `kiem_nop_bai.py` |
-| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang 100 điểm và cách chấm · cách nộp · điểm tự kiểm từng chặng |
+| Thư mục, file                                                                              | Dùng để                                                           |
+| ------------------------------------------------------------------------------------------ | ----------------------------------------------------------------- |
+| [`README.md`](README.md)                                                                   | **Mục 1** của bài nộp: thông tin đầu bài, và mục lục tới mục 2–6  |
+| [`ngay-22/`](ngay-22/)                                                                     | Bài làm của bạn: **mục 2–6** theo đúng khung bài nộp, cộng AI log |
+| [`docs/`](docs/)                                                                           | Hướng dẫn từng bước                                               |
+| [`scripts/`](scripts/)                                                                     | Script tự kiểm `kiem_nop_bai.py`                                  |
+| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang 100 điểm và cách chấm · cách nộp · điểm tự kiểm từng chặng  |
 
 ## 1. Thông tin đầu bài
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Ngành đã chọn: <!-- Chọn đúng một: HR / tuyển dụng · Giáo dục / AI tutor · Y tế / symptom checker / health assistant · Mobility / autonomous driving · Media / news / social / political assistant · Content creator -->
+- Họ và tên: Phạm Quang Trường
+- Mã học viên: 2A202603378
+- Lớp: K5 - Track 1
+- Ngành đã chọn: Content creator
 
-| Mục | File |
-|---|---|
-| 2. Industry Risk Snapshot | [`ngay-22/2-industry-snapshot.md`](ngay-22/2-industry-snapshot.md) |
-| 3. Case study 1 | [`ngay-22/3-case-1.md`](ngay-22/3-case-1.md) |
-| 4. Case study 2 | [`ngay-22/4-case-2.md`](ngay-22/4-case-2.md) |
-| 5. Case study 3 (nếu có) | [`ngay-22/5-case-3.md`](ngay-22/5-case-3.md) |
+| Mục                              | File                                                               |
+| -------------------------------- | ------------------------------------------------------------------ |
+| 2. Industry Risk Snapshot        | [`ngay-22/2-industry-snapshot.md`](ngay-22/2-industry-snapshot.md) |
+| 3. Case study 1                  | [`ngay-22/3-case-1.md`](ngay-22/3-case-1.md)                       |
+| 4. Case study 2                  | [`ngay-22/4-case-2.md`](ngay-22/4-case-2.md)                       |
+| 5. Case study 3 (nếu có)         | [`ngay-22/5-case-3.md`](ngay-22/5-case-3.md)                       |
 | 6. Bảng tổng hợp ngắn của cả bàn | [`ngay-22/6-bang-tong-hop-ban.md`](ngay-22/6-bang-tong-hop-ban.md) |
